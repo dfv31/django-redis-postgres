@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+# Django management script for running administrative tasks (e.g., migrate, runserver).
 """Django's command-line utility for administrative tasks."""
 import os
 import sys
