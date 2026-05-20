@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "Bash(docker compose:*)"
+      "Bash(docker compose:*)",
+      "mcp__sam-mcp__get_instructions",
+      "mcp__sam-mcp__complete_task"
     ],
     "deny": []
   }
